@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World Today — 3 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; background: #fff; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: #111; }
+  .page { width: 1024px; height: 1024px; padding: 10px 16px 8px; }
+  .topstrip { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 2px; color: #444; border-bottom: 2px solid #111; padding-bottom: 4px; }
+  .masthead { text-align: center; }
+  .masthead h1 { font-family: Georgia, "Times New Roman", serif; font-size: 58px; line-height: 1.02; letter-spacing: 1px; padding-top: 3px; }
+  .dateline { color: #c00; font-size: 21px; font-weight: 700; letter-spacing: 4px; padding-top: 1px; }
+  .subline { font-size: 13px; color: #555; font-style: italic; padding: 1px 0 4px; }
+  .utcbar { display: flex; border-top: 2px solid #111; border-bottom: 2px solid #111; margin-bottom: 8px; }
+  .utcbar div { flex: 1; text-align: center; font-size: 11px; letter-spacing: 1px; padding: 4px 0; border-right: 1px solid #999; }
+  .utcbar div:last-child { border-right: none; }
+  .utcbar b { color: #c00; }
+  .region { font-size: 10px; font-weight: 700; letter-spacing: 1px; color: #c00; }
+  .region .upd { color: #111; }
+  /* Lead: Kyiv mall strike, with illustration scene on the right */
+  .lead { display: flex; border-bottom: 1px solid #999; padding-bottom: 5px; margin-bottom: 5px; }
+  .lead-text { flex: 1; padding-right: 14px; }
+  .lead-text h2 { font-family: Georgia, serif; font-size: 22px; line-height: 1.08; padding: 2px 0; }
+  .lead-text .dek { font-size: 14px; line-height: 1.25; color: #333; }
+  .lead-text .claim { font-size: 11.5px; line-height: 1.3; color: #555; font-style: italic; padding-top: 2px; }
+  .lead-text .claim b { color: #c00; font-style: normal; }
+  .scene { width: 250px; flex: none; border-left: 1px solid #ccc; padding-left: 10px; }
+  .scene svg { display: block; }
+  .scene .cap { font-size: 10px; color: #666; text-align: center; padding-top: 1px; }
+  /* Two-lead row */
+  .row2 { display: flex; border-bottom: 1px solid #999; padding-bottom: 4px; margin-bottom: 4px; }
+  .row2 .tile { flex: 1; padding-right: 12px; }
+  .row2 .tile + .tile { border-left: 1px solid #ccc; padding-left: 12px; }
+  .row2 h3 { font-family: Georgia, serif; font-size: 17px; line-height: 1.1; padding: 1px 0; }
+  .row2 .dek { font-size: 13px; line-height: 1.25; color: #333; }
+  /* Three-tile row */
+  .row3 { display: flex; border-bottom: 2px solid #111; padding-bottom: 4px; margin-bottom: 4px; }
+  .row3 .tile { flex: 1; padding-right: 10px; }
+  .row3 .tile + .tile { border-left: 1px solid #ccc; padding-left: 10px; }
+  .row3 h3 { font-family: Georgia, serif; font-size: 15px; line-height: 1.12; padding: 1px 0; }
+  .row3 .dek { font-size: 12.5px; line-height: 1.25; color: #333; }
+  /* Map */
+  .maphead { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; padding-bottom: 2px; }
+  .map { position: relative; height: 82px; border-top: 1px solid #bbb; border-bottom: 1px solid #bbb; margin-bottom: 5px;
+    background: linear-gradient(#fafafa, #f2f2f2); }
+  .map .zone { position: absolute; font-size: 10px; letter-spacing: 2px; color: #999; }
+  .map .dot { position: absolute; width: 7px; height: 7px; background: #c00; border-radius: 50%; }
+  .map .lbl { position: absolute; font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; }
+  /* Story grid */
+  .grid { display: flex; flex-wrap: wrap; }
+  .cell { width: 33.333%; padding: 2px 10px 2px 0; border-bottom: 1px solid #ddd; }
+  .cell:nth-child(3n+2) { padding-left: 10px; border-left: 1px solid #eee; }
+  .cell:nth-child(3n) { padding-left: 10px; border-left: 1px solid #eee; }
+  .cell h4 { font-size: 13.5px; line-height: 1.15; padding: 1px 0; }
+  .cell .dek { font-size: 12px; line-height: 1.25; color: #444; }
+  .footer { display: flex; justify-content: space-between; border-top: 2px solid #111; margin-top: 4px; padding-top: 2px; font-size: 10.5px; color: #555; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topstrip"><span>THE WORLD IN ONE PAGE</span><span>36 STORIES &middot; 12 REGIONS</span></div>
+  <div class="masthead">
+    <h1>THE WORLD TODAY</h1>
+    <div class="dateline">THURSDAY, 3 DECEMBER 2026</div>
+    <div class="subline">One day &middot; One page &middot; Every story dated 3 December 2026 unless marked [update]</div>
+  </div>
+  <div class="utcbar">
+    <div><b>00&ndash;06 UTC</b> &middot; ASIA&rsquo;S DAY BEGINS</div>
+    <div><b>06&ndash;12 UTC</b> &middot; EUROPE OPENS</div>
+    <div><b>12&ndash;18 UTC</b> &middot; AMERICAS AT NOON</div>
+    <div><b>18&ndash;24 UTC</b> &middot; THE DAY CLOSES</div>
+  </div>
+
+  <div class="lead">
+    <div class="lead-text">
+      <div class="region">EUROPE &middot; KYIV</div>
+      <h2>Russian strike hits Kyiv mall; 4 killed</h2>
+      <div class="dek">Third straight day of attacks on the capital; 29 hurt at Obolon centre.</div>
+      <div class="claim"><b>CLAIM:</b> 4 killed &middot; 29 hurt &mdash; Wed toll 21+ dead; German embassy, opera house hit.</div>
+    </div>
+    <div class="scene">
+      <svg width="238" height="86" viewBox="0 0 238 86" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shopping mall struck, third day of attacks">
+        <rect x="14" y="44" width="120" height="36" fill="#d8d8d8" stroke="#111" stroke-width="1.5"/>
+        <rect x="14" y="36" width="120" height="8" fill="#1f4e79" stroke="#111" stroke-width="1.5"/>
+        <text x="74" y="43" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" font-family="Arial">MALL</text>
+        <rect x="22" y="52" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1"/>
+        <rect x="44" y="52" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1"/>
+        <rect x="66" y="52" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1"/>
+        <rect x="88" y="52" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1"/>
+        <rect x="110" y="52" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1"/>
+        <rect x="60" y="68" width="28" height="12" fill="#8f0000" stroke="#111" stroke-width="1"/>
+        <path d="M74 8 L80 20 L94 16 L84 26 L96 32 L82 34 L86 48 L74 38 L62 48 L66 34 L52 32 L64 26 L54 16 L68 20 Z" fill="#c00" stroke="#7a0000" stroke-width="1"/>
+        <circle cx="104" cy="14" r="5" fill="#999"/>
+        <circle cx="116" cy="8" r="7" fill="#bbb"/>
+        <circle cx="128" cy="16" r="4" fill="#999"/>
+        <text x="180" y="30" font-size="13" font-weight="bold" fill="#c00" text-anchor="middle" font-family="Arial">DAY 3</text>
+        <text x="180" y="46" font-size="10" fill="#111" text-anchor="middle" font-family="Arial">of strikes</text>
+        <text x="180" y="60" font-size="10" fill="#555" text-anchor="middle" font-family="Arial">on Kyiv</text>
+        <line x1="150" y1="12" x2="150" y2="72" stroke="#ccc" stroke-width="1"/>
+      </svg>
+      <div class="cap">Obolon mall, Kyiv &mdash; third straight day of strikes</div>
+    </div>
+  </div>
+
+  <div class="row2">
+    <div class="tile">
+      <div class="region">US &middot; WASHINGTON</div>
+      <h3>Huang admits chips were smuggled to China</h3>
+      <div class="dek">Nvidia chief grilled under oath; Trump defends him mid-hearing.</div>
+    </div>
+    <div class="tile">
+      <div class="region">GULF &middot; HORMUZ</div>
+      <h3>Tanker explodes on mine leaving Hormuz</h3>
+      <div class="dek">IRGC: covert exit under US air cover; Brent climbs to $96.</div>
+    </div>
+  </div>
+
+  <div class="row3">
+    <div class="tile">
+      <div class="region">EUROPE &middot; BRUSSELS</div>
+      <h3>NATO split on shooting down Russian missiles</h3>
+      <div class="dek">Poland urges allies; Kremlin warns of escalation.</div>
+    </div>
+    <div class="tile">
+      <div class="region">MIDDLE EAST &middot; GAZA</div>
+      <h3>500 troops could deploy to Gaza in 60 days</h3>
+      <div class="dek">US-led force would stage from Rafah base.</div>
+    </div>
+    <div class="tile">
+      <div class="region">MIDDLE EAST &middot; JERUSALEM</div>
+      <h3>Eisenkot back on track to oust Netanyahu</h3>
+      <div class="dek">Allies break ranks on Arab-backed coalition.</div>
+    </div>
+  </div>
+
+  <div class="maphead">WHERE IT HAPPENED &mdash; 3 DECEMBER 2026</div>
+  <div class="map">
+    <span class="zone" style="left:18px;top:6px;">NORTH AMERICA</span>
+    <span class="zone" style="left:330px;top:6px;">EUROPE</span>
+    <span class="zone" style="left:480px;top:74px;">AFRICA</span>
+    <span class="zone" style="left:720px;top:6px;">ASIA</span>
+    <span class="dot" style="left:150px;top:42px;"></span><span class="lbl" style="left:128px;top:24px;">WASHINGTON</span>
+    <span class="dot" style="left:180px;top:66px;"></span>
+    <span class="dot" style="left:250px;top:30px;"></span>
+    <span class="dot" style="left:330px;top:52px;"></span><span class="lbl" style="left:318px;top:62px;">BERLIN</span>
+    <span class="dot" style="left:420px;top:30px;"></span><span class="lbl" style="left:408px;top:14px;">KYIV</span>
+    <span class="dot" style="left:445px;top:48px;"></span>
+    <span class="dot" style="left:470px;top:34px;"></span>
+    <span class="dot" style="left:520px;top:44px;"></span><span class="lbl" style="left:505px;top:56px;">GAZA</span>
+    <span class="dot" style="left:560px;top:60px;"></span>
+    <span class="dot" style="left:600px;top:36px;"></span>
+    <span class="dot" style="left:640px;top:52px;"></span>
+    <span class="dot" style="left:690px;top:28px;"></span>
+    <span class="dot" style="left:720px;top:48px;"></span>
+    <span class="dot" style="left:760px;top:34px;"></span><span class="lbl" style="left:738px;top:16px;">BEIJING</span>
+    <span class="dot" style="left:800px;top:56px;"></span>
+    <span class="dot" style="left:840px;top:30px;"></span>
+    <span class="dot" style="left:880px;top:48px;"></span><span class="lbl" style="left:862px;top:30px;">TOKYO</span>
+    <span class="dot" style="left:910px;top:34px;"></span>
+    <span class="dot" style="left:940px;top:52px;"></span>
+    <span class="dot" style="left:200px;top:68px;"></span><span class="lbl" style="left:184px;top:72px;">CARACAS</span>
+    <span class="dot" style="left:380px;top:68px;"></span>
+    <span class="dot" style="left:480px;top:64px;"></span>
+    <span class="dot" style="left:540px;top:66px;"></span>
+    <span class="dot" style="left:660px;top:64px;"></span>
+    <span class="dot" style="left:740px;top:68px;"></span>
+    <span class="dot" style="left:820px;top:66px;"></span>
+    <span class="dot" style="left:900px;top:68px;"></span>
+    <span class="dot" style="left:120px;top:60px;"></span>
+    <span class="dot" style="left:290px;top:70px;"></span>
+    <span class="dot" style="left:580px;top:22px;"></span>
+    <span class="dot" style="left:960px;top:60px;"></span>
+    <span class="dot" style="left:60px;top:30px;"></span>
+  </div>
+
+  <div class="grid">
+    <div class="cell"><div class="region">EUROPE</div><h4>Berlin summons Russian envoy</h4><div class="dek">Embassy damaged in Kyiv strikes.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Moscow summons UK, France envoys</h4><div class="dek">Fake Macron call transcript row.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Denmark&ndash;France sign nuclear pact</h4><div class="dek">Deterrence vow amid Russian threats.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Germany plans &euro;6.7bn space defence</h4><div class="dek">Package counters orbital threats.</div></div>
+    <div class="cell"><div class="region">UKRAINE <span class="upd">[UPDATE]</span></div><h4>Wed toll: 21+ dead in Kyiv</h4><div class="dek">Opera house, embassy damaged.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Houthi debris hits Riyadh tower</h4><div class="dek">Four hurt in office block strike.</div></div>
+    <div class="cell"><div class="region">MIDDLE EAST</div><h4>Israel razes six settler outposts</h4><div class="dek">Rare West Bank crackdown.</div></div>
+    <div class="cell"><div class="region">GULF</div><h4>UAE quits US-led Sudan peace group</h4><div class="dek">Abu Dhabi exits peace effort.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>Kim ends first state visit to China</h4><div class="dek">Two days of talks in Beijing.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>India expands parliament, redraws map</h4><div class="dek">Upper house passes bills 177&ndash;65.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>Nepal declares 3,915 flood missing dead</h4><div class="dek">August toll closes at last.</div></div>
+    <div class="cell"><div class="region">ASIA</div><h4>China unveils light stealth fighter</h4><div class="dek">AVIC shows crewed, uncrewed jets.</div></div>
+    <div class="cell"><div class="region">AFRICA</div><h4>Sudan accuses UAE of arming RSF</h4><div class="dek">War crimes claims escalate.</div></div>
+    <div class="cell"><div class="region">AMERICAS</div><h4>Gonz&aacute;lez returns from exile</h4><div class="dek">Opposition victor back after 2 years.</div></div>
+    <div class="cell"><div class="region">AMERICAS</div><h4>Haiti forces retake power plant</h4><div class="dek">Gangs pushed from Coast Guard HQ.</div></div>
+    <div class="cell"><div class="region">AMERICAS</div><h4>Hasina return could be delayed</h4><div class="dek">Dhaka insists on extradition.</div></div>
+    <div class="cell"><div class="region">US</div><h4>Supreme Court split on gun bans</h4><div class="dek">Justices weigh state AR-15 laws.</div></div>
+    <div class="cell"><div class="region">US</div><h4>Fort Hood execution moved to Saturday</h4><div class="dek">Hasan asks high court to stop it.</div></div>
+    <div class="cell"><div class="region">US</div><h4>Trump clears Syria for US military aid</h4><div class="dek">Damascus gets Pentagon support.</div></div>
+    <div class="cell"><div class="region">US <span class="upd">[UPDATE]</span></div><h4>Epstein bill reaches Trump&rsquo;s desk</h4><div class="dek">Senate passes files act unanimously.</div></div>
+    <div class="cell"><div class="region">MARKETS</div><h4>Dow wins seventh straight day</h4><div class="dek">Index closes at 51,257.</div></div>
+    <div class="cell"><div class="region">MARKETS</div><h4>Bitcoin plunges 10% below $53,000</h4><div class="dek">Crypto rout as quantum fears rise.</div></div>
+    <div class="cell"><div class="region">MARKETS</div><h4>Gold breaks $3,700; Fed hike priced</h4><div class="dek">Traders see 93% chance of rise.</div></div>
+    <div class="cell"><div class="region">TECH</div><h4>NSA warns AI is cracking crypto</h4><div class="dek">Tech giants back post-quantum shift.</div></div>
+    <div class="cell"><div class="region">TECH</div><h4>Google launches Gemini 4 Live</h4><div class="dek">Real-time AI, three times faster.</div></div>
+    <div class="cell"><div class="region">TECH</div><h4>Salesforce sinks 10%; Snowflake jumps</h4><div class="dek">Earnings split the cloud sector.</div></div>
+    <div class="cell"><div class="region">SCIENCE</div><h4>November heat +2.05&deg;C, a record</h4><div class="dek">Warmest November, Copernicus says.</div></div>
+    <div class="cell"><div class="region">SCIENCE</div><h4>El Ni&ntilde;o to last through March</h4><div class="dek">UN agency sees droughts, floods.</div></div>
+    <div class="cell"><div class="region">CULTURE</div><h4>Bad Bunny tops Spotify Wrapped</h4><div class="dek">Most-streamed artist, fifth time.</div></div>
+    <div class="cell"><div class="region">EUROPE</div><h4>Nobel Peace Prize chief removed</h4><div class="dek">Frydnes denied a second term.</div></div>
+  </div>
+
+  <div class="footer"><span>THE WORLD TODAY &middot; THURSDAY 3 DECEMBER 2026</span><span>Sources: AP &middot; Reuters &middot; Euronews &middot; Al Jazeera &middot; national wires</span></div>
+</div>
+</body>
+</html>
