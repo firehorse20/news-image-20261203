@@ -34,6 +34,12 @@ if (png.length < 33 || png.toString('ascii', 12, 16) !== 'IHDR') fail('no IHDR c
 const width = png.readUInt32BE(16);
 const height = png.readUInt32BE(20);
 if (width !== 1024 || height !== 1024) fail(`is ${width}x${height}, not 1024x1024`);
+const bitDepth = png[24];
+const colorType = png[25];
+if (bitDepth !== 8) fail(`bit depth is ${bitDepth}, not 8`);
+if (colorType !== 2 && colorType !== 6) {
+  fail(`color type is ${colorType}, not truecolor (2) or truecolor+alpha (6)`);
+}
 
 // Walk the chunk list: an IDAT chunk must appear, and the file must end
 // with a 12-byte IEND chunk (length 0, type IEND, CRC).
